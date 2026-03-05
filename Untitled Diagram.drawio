@@ -1,0 +1,25 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" version="29.6.0">
+  <diagram name="Page-1" id="Je_gFHTKRFfOujQocJmQ">
+    <mxGraphModel dx="1289" dy="709" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KsZuRfFFGFzd6go4vmZe-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Eat .K.S" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="KsZuRfFFGFzd6go4vmZe-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Sign up/&lt;div&gt;login&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="707" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="KsZuRfFFGFzd6go4vmZe-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Socials" vertex="1">
+          <mxGeometry height="130" width="280" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="KsZuRfFFGFzd6go4vmZe-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="Reviews:&lt;div&gt;Karen: I loved this would definitely use again 10/10&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="280" x="280" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="KsZuRfFFGFzd6go4vmZe-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;Copy right:&amp;nbsp;&lt;span style=&quot;box-sizing: inherit; color: rgb(33, 33, 33); font-family: Lora, serif; background-color: rgb(255, 255, 255);&quot;&gt;© 2026 Eat .K.S. All rights reserved. The content on this website, including text, images, graphics, and other material, is protected by copyright law. No part of this website may be copied, reproduced, or used in any form without prior written permission.&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="267" x="560" y="620" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
